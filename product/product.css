@@ -1,0 +1,8 @@
+.my-background {
+    background-image: url("/images/NipponPaint/5-Feng-Shui-Tips-for-the-Bedroom.webp"); /* Replace with your actual image URL */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh; 
+}
+

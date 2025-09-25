@@ -1,0 +1,9 @@
+.card {
+   box-shadow: 1px 1px 5px rgb(30, 13, 13);
+   transition-property: all;
+    transition-duration: 0.2s;
+}
+.card:hover {
+   box-shadow: 1px 1px 15px rgb(30, 13, 13);
+   transform: scale(1);
+}
